@@ -20149,7 +20149,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 120703,123813,https://github.com/zchee/material-ui-rails,,,,,,2015-04-01 12:35:07.199952,2015-04-01 12:35:07.201869
 120704,123814,http://www.denkgroot.com,,,,,,2015-04-01 12:48:28.068999,2015-04-01 12:48:28.07094
 120705,123815,https://github.com/plexus/attribs,,,,,,2015-04-01 12:55:39.654758,2015-04-01 12:55:39.656934
-120706,123816,https://github.com/Kris-LIBIS/LIBIS_Tools,,,,,,2015-04-01 13:57:57.252092,2015-04-01 13:57:57.254102
+120706,123816,https://github.com/libis/LIBIS_Tools,,,,,,2015-04-01 13:57:57.252092,2026-11-28 00:19:37.540034
 120707,123817,https://rom-rb.org/,,,,,,2015-04-01 14:17:11.456905,2015-04-01 14:17:11.458588
 120708,123818,https://github.com/emartech/sequel-connection_regenerator,,,,,,2015-04-01 14:18:45.644051,2015-04-01 14:18:45.645988
 120709,123819,https://github.com/SchemaPlus/schema_plus_default_expr,,,,,,2015-04-01 14:24:50.574141,2015-04-01 14:24:50.575487
@@ -34158,7 +34158,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 135199,138330,https://github.com/carbonfive/raygun,,,,,,2015-12-30 05:15:03.960439,2015-12-30 05:15:03.962142
 135200,138331,http://rubygems.org/gems/cloud_kit-ruby,,,,,,2015-12-30 06:06:53.443718,2015-12-30 06:06:53.445864
 135201,138332,"",,,,,,2015-12-30 06:37:54.105124,2015-12-30 06:37:54.107025
-135202,138333,https://products.aspose.cloud/cells/ruby,,,,,,2015-12-30 06:41:53.34784,2025-06-20 08:19:33.553046
+135202,138333,https://products.aspose.cloud/cells/,,,,,,2015-12-30 06:41:53.34784,2026-11-29 12:01:10.508223
 135203,138334,https://github.com/tencentyun,,,,,,2015-12-30 07:25:37.060751,2015-12-30 07:25:37.062643
 135204,138335,https://github.com/mocoso/blinkbox_films,,,,,,2015-12-30 07:35:22.546858,2015-12-30 07:35:22.548732
 135205,138336,http://github.com/ngtk/ancestors_that_implement_instance_method,,,,,,2015-12-30 07:52:39.869672,2015-12-30 07:52:39.871639
@@ -40615,7 +40615,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 141909,145060,https://github.com/ruby-grape/grape-swagger-entity,,,,,,2016-05-11 03:51:01.553361,2016-11-21 16:59:07.013661
 141910,145061,https://github.com/ansoni/fluent-plugin-aws-ec2-metadata-filter,,,,,,2016-05-11 03:53:48.529367,2016-05-11 03:53:48.532928
 141912,145063,https://github.com/Widdershin/pleasant-lawyer-cli,,,,,,2016-05-11 04:47:16.938591,2016-05-11 04:47:16.940002
-141914,145065,https://github.com/corlewsolutions/format_restricter_rails,,,,,,2016-05-11 05:22:20.484546,2016-05-11 05:22:20.486736
+141914,145065,https://github.com/roberts1000/format_restricter_rails,,,,,,2016-05-11 05:22:20.484546,2026-11-26 02:01:25.624465
 141915,145066,https://github.com/tkvern/china_city,,,,,,2016-05-11 07:36:08.473172,2016-05-11 07:36:08.475444
 141917,145068,https://github.com/oxoooo/aja,,,,,,2016-05-11 09:37:39.654897,2016-05-11 09:37:39.656864
 141918,145069,https://github.com/sanzen-sekai/flagist,,,,,,2016-05-11 09:44:30.210927,2016-05-11 09:44:30.213182
@@ -42272,7 +42272,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 143612,146763,https://github.com/w1zeman1p/omniauth-myvr,,,,,,2016-06-17 23:55:19.202508,2016-06-17 23:55:19.204321
 143613,146764,https://github.com/douyw/sqlpp11gen,,,,,,2016-06-18 01:48:30.627592,2016-06-18 01:48:30.629054
 143614,146765,https://github.com/l0gicpath/sortviz,,,,,,2016-06-18 04:46:54.846041,2016-06-20 03:30:31.683843
-143615,146766,http://rbur004.github.com/configuration/,,,,,,2016-06-18 04:53:48.805828,2016-06-18 04:53:48.807306
+143615,146766,https://github.com/wikarekare/wikk_configuration,,,,,,2016-06-18 04:53:48.805828,2026-11-29 04:57:06.874062
 143616,146767,https://github.com/quicksurf/gml,,,,,,2016-06-18 06:03:30.827118,2016-06-18 06:03:30.828343
 143617,146768,https://gitlab.com/hodlhodl-public/currency-rate,,,,,,2016-06-18 07:52:14.93369,2019-10-03 15:00:50.130413
 143618,146769,https://github.com/Tmpv/light_currency_converter,,,,,,2016-06-18 09:08:01.264518,2016-06-18 09:08:01.267973
@@ -49119,7 +49119,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 150650,153808,https://github.com/prospectio/hunterio,,,,,,2016-12-01 16:49:11.042625,2016-12-01 16:49:11.044729
 150651,153809,http://rubygems.org/gems/FatIntakeSp,,,,,,2016-12-01 17:00:26.531976,2016-12-01 17:00:26.533631
 150652,153810,https://github.com/testdouble/supertitle,,,,,,2016-12-01 17:03:11.45042,2016-12-01 17:03:11.451528
-150653,153811,https://github.com/m0n9oose/omniauth_openid_connect,,,,,,2016-12-01 17:07:37.370554,2019-11-09 09:24:20.238972
+150653,153811,https://github.com/omniauth/omniauth_openid_connect,,,,,,2016-12-01 17:07:37.370554,2026-11-28 04:21:12.231584
 150654,153812,http://github.com/lndl/valicuit,,,,,,2016-12-01 17:31:05.597522,2016-12-01 17:31:05.600617
 150655,153813,https://github.com/schneems/living_dead,,,,,,2016-12-01 18:20:46.661568,2016-12-01 18:20:46.664376
 150656,153814,https://pixelfaucet.com/gems/logbrarian,"","","",https://github.com/SleepingInsomniac/logbrarian,"",2016-12-01 18:22:36.233653,2016-12-01 18:29:40.969305
@@ -62007,7 +62007,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 164137,167295,http://app.conviso.com.br,,,,,,2017-11-19 18:11:26.465058,2017-11-19 18:11:26.466786
 164138,167296,http://app.conviso.com.br,,,,,,2017-11-19 18:12:31.472673,2017-11-19 18:12:31.474563
 164139,167297,http://ideonetwork.it/,,,,,,2017-11-19 18:39:04.548987,2017-11-19 18:39:04.550544
-164140,167298,https://github.com/xlgmokha/saml-kit,"","","",https://github.com/saml-kit/saml-kit/,"",2017-11-19 20:54:49.549322,2021-02-04 23:05:08.316458
+164140,167298,https://github.com/mokhan-ca/saml-kit,"","","",https://github.com/saml-kit/saml-kit/,"",2017-11-19 20:54:49.549322,2026-11-25 02:33:25.341636
 164141,167299,https://github.com/kul1/jinda,,,,,,2017-11-19 21:04:49.403334,2017-12-18 08:35:34.919917
 164142,167300,https://www.github.com/jeremydwayne/dynamic_search,,,,,,2017-11-19 21:25:45.136392,2017-11-19 21:42:15.306459
 164143,167301,https://github.com/itbeast/ms-docx,,,,,,2017-11-19 22:30:15.41715,2017-11-19 22:30:15.418895
@@ -63228,7 +63228,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 165457,168615,https://github.com/avanier/knowngithub,,,,,,2017-12-28 17:42:03.593636,2017-12-28 17:42:03.595409
 165458,168616,https://github.com/ecin/rspec-nice-html-formatter,,,,,,2017-12-28 17:52:45.520871,2017-12-28 17:52:45.521945
 165462,168620,https://github.com/christianmccormick/rails_base_api_scaffold,,,,,,2017-12-28 18:44:40.047037,2017-12-28 18:44:40.048493
-165463,168621,https://github.com/xlgmokha/xml-kit,,,,,,2017-12-28 19:19:47.355564,2022-05-23 20:50:54.214095
+165463,168621,https://github.com/mokhan-ca/xml-kit,,,,,,2017-12-28 19:19:47.355564,2026-11-25 01:45:17.008175
 165464,168622,https://github.com/jbernsie/arkhive,,,,,,2017-12-28 19:29:08.27125,2017-12-28 19:29:08.272547
 165465,168623,https://rubygems.org/gem/zendeskdumper,,,,,,2017-12-28 20:05:37.067166,2017-12-28 20:05:37.068852
 165466,168624,https://github.com/mastermindg/farmstead,,,,,,2017-12-28 20:47:07.099712,2017-12-28 20:59:38.611371
@@ -67543,7 +67543,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 169941,173098,https://github.com/araneforseti/api-tester,,,,,,2018-05-07 19:52:18.848604,2018-05-07 19:52:18.850265
 169942,173099,https://github.com/katleiahramos/ethical_clothing-CLI-app,,,,,,2018-05-07 20:08:16.34665,2018-05-07 20:08:16.348062
 169943,173100,https://github.com/mhs/capybara-spa,,,,,,2018-05-07 20:46:33.107896,2018-05-07 20:46:33.109043
-169944,173101,https://src.mokhan.ca/xlgmokha/net-hippie,,,,,,2018-05-07 20:56:15.735006,2026-02-01 08:05:58.143315
+169944,173101,https://github.com/mokhan-ca/net-hippie,,,,,,2018-05-07 20:56:15.735006,2026-11-25 03:43:07.799314
 169945,173102,,,,,,,2018-05-07 21:46:12.564131,2018-05-07 21:46:12.564131
 169946,173103,https://phcdevworks.com/,,,,,,2018-05-07 22:01:31.211955,2019-04-10 10:50:34.523729
 169947,173104,https://github.com/honeycombio/faraday-honeycomb,,,,,,2018-05-07 22:15:39.389881,2018-05-07 22:15:39.391467
@@ -68605,7 +68605,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 171045,174202,http://rubygems.org/gems/hola,,,,,,2018-06-11 18:42:49.002957,2018-06-11 18:42:49.004758
 171046,174203,https://github.com/tablexi/tablexi_dev-generators,,,,,,2018-06-11 19:01:13.654965,2018-06-11 19:01:13.656547
 171047,174204,,,,,,,2018-06-11 19:36:46.766926,2023-07-13 08:24:10.403439
-171048,174205,http://www.github.com/noelrappin/date_by_example,,,,,,2018-06-11 20:04:40.642257,2018-06-11 20:04:40.643428
+171048,174205,https://github.com/noelrappin/date_by_example,,,,,,2018-06-11 20:04:40.642257,2026-11-27 15:43:33.488062
 171049,174206,https://github.com/dannyben/requires,,,,,,2018-06-11 20:14:03.538302,2018-06-11 20:14:03.539838
 171050,174207,https://github.com/Envek/yard-dry-initializer,,,,,,2018-06-11 21:15:06.999739,2018-06-11 21:15:07.001099
 171051,174208,https://github.com/ochorocho/gitlab-mirror-pull,,,,,,2018-06-11 22:27:19.55955,2018-06-11 22:27:19.560706
@@ -70205,7 +70205,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 172701,175883,https://github.com/alexbahner1/vl6180_pi,,,,,,2018-08-09 22:16:56.636848,2018-08-09 22:16:56.63788
 172702,175884,https://github.com/tongueroo/dynomite,,,,,,2018-08-10 00:00:42.458726,2018-08-10 00:00:42.460937
 172703,175885,https://github.com/ForeverZer0/paradox,,,,,,2018-08-10 01:27:59.613352,2018-08-10 01:27:59.614507
-172704,175886,https://github.com/metanorma/metanorma-mpfd,,,,,,2018-08-10 02:51:20.850763,2019-04-04 11:26:46.29701
+172704,175886,https://github.com/riboseinc/metanorma-mpfd,,,,,,2018-08-10 02:51:20.850763,2026-11-30 16:26:13.127781
 172705,175887,https://github.com/ermaker/uu,,,,,,2018-08-10 04:32:23.060349,2018-08-10 04:32:23.062094
 172706,175888,https://github.com/QultureRocks/cacheable_models,,,,,,2018-08-10 04:33:32.807811,2018-08-10 04:33:32.808963
 172707,175889,https://github.com/RnD-Soft/docker_toolkit,,,,,,2018-08-10 06:31:48.690448,2018-08-10 06:31:48.692067
@@ -72280,7 +72280,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 174818,178034,https://github.com/ashishprajapati/add_image_inside_pdf,,,,,,2018-10-28 00:31:59.636016,2018-10-28 00:31:59.63712
 174819,178035,https://github.com/getto-systems/rubygems-getto-repository-sequel,,,,,,2018-10-28 01:31:03.859981,2018-10-28 04:24:34.970357
 174820,178036,https://github.com/getto-systems/rubygems-getto-roda,,,,,,2018-10-28 03:03:08.254062,2018-10-28 04:29:15.154536
-174821,178037,http://github.com/kuntoaji/enkrip,,,,,,2018-10-28 03:16:08.06337,2018-10-28 03:16:08.06499
+174821,178037,https://github.com/kuntoaji/enkrip,,,,,,2018-10-28 03:16:08.06337,2026-11-29 02:29:25.173212
 174822,178038,https://github.com/getto-systems/rubygems-monban-repository,,,,,,2018-10-28 05:14:19.534588,2018-10-28 05:14:19.535735
 174823,178039,https://github.com/getto-systems/rubygems-monban-core,,,,,,2018-10-28 06:11:37.405038,2018-10-28 06:11:37.406674
 174824,178040,https://github.com/risacan/lita-locale_ja,,,,,,2018-10-28 08:15:48.56753,2018-10-28 08:15:48.569075
@@ -73842,7 +73842,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 176407,179651,https://github.com/fortran-team/jekyll-lunr-js-search-multilingual,,,,,,2018-12-26 16:48:51.956928,2018-12-26 16:48:51.958029
 176408,179653,https://openapi-generator.tech,,,,,,2018-12-26 18:29:15.205041,2018-12-26 18:29:15.206625
 176409,179654,https://github.com/jengracia/ruby_palindrome,,,,,,2018-12-26 19:22:06.60171,2018-12-26 19:22:06.602751
-176410,179655,https://github.com/xlgmokha/scim-kit,,,,,,2018-12-26 20:05:30.479225,2022-05-23 20:55:36.047835
+176410,179655,https://github.com/mokhan-ca/scim-kit,,,,,,2018-12-26 20:05:30.479225,2026-11-24 22:18:46.265079
 176411,179656,https://github.com/gregors/princeton_standard_libraries,,,,,,2018-12-26 21:28:44.241015,2018-12-26 21:28:44.242749
 176412,179657,https://github.com/skcc321/reform_errors_objects,,,,,,2018-12-26 22:41:12.454105,2018-12-26 22:41:12.455467
 176413,179658,https://github.com/mdub/pager_judy,,,,,,2018-12-26 22:49:05.591453,2018-12-26 22:49:05.592976
@@ -85472,7 +85472,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 188138,191557,https://github.com/googleapis/google-cloud-ruby,,,,,,2020-03-18 16:07:28.930336,2020-03-18 16:07:28.931695
 188139,191558,https://github.com/googleapis/google-cloud-ruby,,,,,,2020-03-18 16:07:28.974849,2020-03-18 16:07:28.976412
 188140,191559,https://github.com/googleapis/google-cloud-ruby,,,,,,2020-03-18 16:07:31.179997,2020-03-18 16:07:31.181875
-188141,191560,https://github.com/mr-sudaca/fixer_api_client,,,,,,2020-03-18 17:34:05.298398,2020-03-18 17:34:05.300146
+188141,191560,https://github.com/jhonhquintero/fixer_api_client,,,,,,2020-03-18 17:34:05.298398,2026-11-26 18:30:39.683753
 188142,191561,https://rubygems.org/gems/ezformat,,,,,,2020-03-18 21:17:07.929279,2020-03-18 21:17:07.930833
 188143,191562,https://github.com/tecracer-theinen/inspec-tkinfo,,,,,,2020-03-18 21:29:31.231137,2020-03-18 21:29:31.232462
 188144,191563,https://github.com/pawelpacana/nanoc-github,,,,,,2020-03-18 21:47:31.375235,2020-03-18 21:47:31.377081
@@ -87680,7 +87680,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 190349,193792,https://gitlab.com/alexives/git_rid,,,,,,2020-06-17 19:57:32.673696,2020-06-17 19:57:32.674618
 190350,193793,https://0xacab.org/sutty/jekyll/adhesiones-jekyll-theme,,,,,,2020-06-17 20:30:47.156565,2020-06-17 20:30:47.157977
 190351,193794,,,,,,,2020-06-17 20:57:08.289156,2020-06-17 20:57:08.289156
-190352,193795,https://github.com/3zcurdia/annealing,,,,,,2020-06-17 22:03:16.782808,2020-06-17 22:03:16.784192
+190352,193795,https://ezcurdia.dev/annealing/,,,,,,2020-06-17 22:03:16.782808,2026-11-27 16:36:45.040021
 190353,193798,https://rubygems.org/gems/festivoscolombia,,,,,,2020-06-17 23:49:03.214975,2020-06-18 12:34:02.910672
 190354,193799,https://github.com/slewsys/tree-red_black,,,,,,2020-06-18 02:05:16.159818,2020-06-18 02:05:16.160705
 190355,193800,https://github.com/riddler/uxid-rb,,,,,,2020-06-18 03:26:15.181917,2020-11-29 16:51:40.539164
@@ -89274,7 +89274,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 191952,195421,https://github.com/MarkFChavez/btfy_client-ruby,,,,,,2020-09-05 17:35:49.05477,2020-09-05 17:35:49.056122
 191953,195422,https://github.com/abhaynikam/boring_generators,,,,,,2020-09-05 17:41:57.497948,2020-09-05 17:41:57.499724
 191954,195423,http://github.com/AndyObtiva/ruby-bash,,,,,,2020-09-05 18:43:14.910747,2020-09-05 18:43:14.912278
-191955,195424,http://www.blitline.com,,,,,,2020-09-05 19:50:25.913683,2020-09-05 19:50:25.915162
+191955,195424,https://www.blitline.com,,,,,,2020-09-05 19:50:25.913683,2026-11-24 23:52:54.628879
 191956,195425,https://github.com/kddnewton/ragel-array,,,,,,2020-09-05 21:09:34.775517,2021-11-17 23:56:06.378944
 191957,195426,https://github.com/coderifous/working_set,,,,,,2020-09-05 22:08:53.564355,2020-09-05 22:08:53.565702
 191958,195427,https://rubygemspec.org/gems/nxgreport,,,,,,2020-09-05 22:29:29.334258,2020-09-06 08:07:37.82646
@@ -95336,7 +95336,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 198022,201534,https://rubygems.org/gems/ats-gem,,,,,,2021-06-28 15:19:19.769078,2021-06-28 15:19:19.770286
 198023,201535,https://github.com/iOSLabUNAM/leonardita,,,,,,2021-06-28 15:52:37.15157,2021-06-28 15:52:37.152514
 198024,201536,https://github.com/H0R15H0/touch_p,,,,,,2021-06-28 16:03:17.62451,2021-06-28 16:03:17.625426
-198025,201537,,,,,,,2021-06-28 16:07:02.353088,2021-06-28 16:07:02.353088
+198025,201537,https://github.com/Muriel-Salvan/secret_string,,,,,,2021-06-28 16:07:02.353088,2026-11-30 17:32:25.681673
 198026,201538,https://github.com/rhydderchc/topgg-ruby,,,,,,2021-06-28 16:52:43.604806,2021-06-28 16:52:43.605723
 198027,201539,https://github.com/pest-control/nlbsg,,,,,,2021-06-28 17:06:03.780507,2021-06-28 17:06:03.781488
 198028,201540,https://github.com/bguban/git_modified_lines,,,,,,2021-06-28 17:11:43.995095,2021-06-28 17:11:43.997279
