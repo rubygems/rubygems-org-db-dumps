@@ -5048,7 +5048,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 19860,20334,http://pablo.rubyforge.org/,,,,,,2009-08-18 05:25:59,2009-08-18 05:25:59
 19862,20336,http://github.com/shairontoledo/popen4,,,,,,2009-08-18 05:26:14,2009-08-18 05:26:14
 19863,20337,http://trac.puremvc.org/PureMVC_Ruby/,,,,,,2009-08-18 05:26:24,2009-08-18 05:26:24
-19864,20338,http://rubyworks.github.com/radix,"","","",http://github.com/rubyworks/radix,http://github.com/rubyworks/radix/issues,2009-08-18 05:26:32,2010-11-02 17:05:54.930784
+19864,20338,https://rubyworks.github.io/radix,"","","",http://github.com/rubyworks/radix,http://github.com/rubyworks/radix/issues,2009-08-18 05:26:32,2026-12-13 16:33:45.172274
 19866,20340,http://mono.kmc.gr.jp/~yhara/,,,,,,2009-08-18 05:26:57,2009-08-18 05:26:57
 19867,20341,http://web.kuicr.kyoto-u.ac.jp/~alexg/rsruby/,,,,,,2009-08-18 05:27:14,2009-08-18 05:27:14
 19868,20342,http://rubyforge.org/ruby-hl7,,,,,,2009-08-18 05:27:21,2009-08-18 05:27:21
@@ -9343,7 +9343,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 24411,25534,https://github.com/rightscale/right_popen,,,,,,2010-01-14 17:17:13.101875,2010-01-14 17:17:13.105315
 24412,25535,http://github.com/rock-n-code/sinatra-pages,,,,,,2010-01-14 17:41:49.315047,2010-01-14 17:41:49.318278
 24413,25537,http://github.com/progressions/ymdp_generator,,,,,,2010-01-14 18:32:40.560424,2010-01-14 18:32:40.56415
-24414,25538,http://github.com/roja/words,http://wiki.github.com/roja/words/,http://rdoc.info/projects/roja/words,"",http://github.com/roja/words,http://github.com/roja/words/issues,2010-01-14 21:06:43.663957,2010-02-11 16:31:25.273681
+24414,25538,https://github.com/roja/words,http://wiki.github.com/roja/words/,http://rdoc.info/projects/roja/words,"",http://github.com/roja/words,http://github.com/roja/words/issues,2010-01-14 21:06:43.663957,2026-12-10 21:00:12.296419
 24415,25539,http://github.com/burke/mysql_incremental_query,,,,,,2010-01-14 21:26:16.7187,2010-01-14 21:26:16.722104
 24416,25540,http://github.com/fizx/parsley-ruby,,,,,,2010-01-14 21:34:13.383055,2010-01-14 21:34:13.384474
 24417,25541,http://github.com/mcmire/ar_oo_select,,,,,,2010-01-14 23:52:57.73434,2010-01-14 23:52:57.738077
@@ -10516,7 +10516,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 25612,26769,http://github.com/collectiveidea/delayed_job,,,,,,2010-02-23 17:09:47.523736,2010-02-23 17:09:47.525242
 25613,26770,http://github.com/rack/rack-contrib/,,,,,,2010-02-23 17:11:41.458605,2010-02-23 17:11:41.462354
 25614,26771,http://github.com/afair/easy_money,,,,,,2010-02-23 17:22:14.121947,2010-02-23 17:22:14.123611
-25615,26772,http://rubyworks.github.com/vanunits,"","",http://groups.google.com/group/rubyworks-mailinglist,http://github.com/rubyworks/vanunits,http://github.com/rubyworks/vanunits/issues,2010-02-23 18:37:03.334546,2010-10-13 21:42:15.183137
+25615,26772,https://github.com/rubyworks/vanunits,"","",http://groups.google.com/group/rubyworks-mailinglist,http://github.com/rubyworks/vanunits,http://github.com/rubyworks/vanunits/issues,2010-02-23 18:37:03.334546,2026-12-10 06:41:59.048411
 25616,26773,http://github.com/ripta/dm-paperclip,"","","",https://github.com/ripta/dm-paperclip,"",2010-02-23 19:39:25.96468,2012-03-21 19:28:32.253539
 25617,26774,http://github.com/titanous/mongo-store,"",http://rdoc.info/projects/titanous/mongo-store,"",http://github.com/titanous/mongo-store,http://github.com/titanous/mongo-store/issues,2010-02-23 20:59:16.727234,2010-05-14 21:10:00.044914
 25618,26775,http://github.com/bigfleet/acts_as_eventable,,,,,,2010-02-23 21:38:06.791706,2010-02-23 21:38:06.795418
@@ -24919,7 +24919,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 40360,41957,https://github.com/starrhorne/digest_perfect,,,,,,2011-05-22 15:43:52.958051,2011-05-22 15:43:52.962946
 40361,41958,http://github.com/cheezy/page-object,https://github.com/cheezy/page-object/wiki/page-object,http://rubydoc.info/github/cheezy/page-object/master/frames,"",https://github.com/cheezy/page-object,https://github.com/cheezy/page-object/issues?direction=desc&sort=created&state=open,2011-05-22 16:06:37.567542,2012-07-19 10:50:23.859557
 40362,41959,https://bitbucket.org/winebarrel/rgossip,,,,,,2011-05-22 17:08:27.762787,2011-05-22 17:08:27.767812
-40363,41960,http://rubyworks.github.com/yard-tomdoc,"",http://rubyworks.github.com/yard-tomdoc/doc,http://groups.google.com/group/rubyworks-mailinglist,http://github.com/rubyworks/yard-tomdoc,http://github.com/rubyworks/yard-tomdoc/issues,2011-05-22 17:37:05.78605,2011-05-22 17:38:58.054495
+40363,41960,https://github.com/rubyworks/yard-tomdoc,"",http://rubyworks.github.com/yard-tomdoc/doc,http://groups.google.com/group/rubyworks-mailinglist,http://github.com/rubyworks/yard-tomdoc,http://github.com/rubyworks/yard-tomdoc/issues,2011-05-22 17:37:05.78605,2026-12-09 16:59:53.03992
 40364,41961,http://github.com/cschwartz/graphael-rails,"","","",https://github.com/bpoweski/graphael-rails,"",2011-05-22 18:02:50.658199,2012-04-18 15:21:37.363119
 40365,41962,http://github.com/jatkins/sweetsie,"","","","","",2011-05-22 19:01:19.012388,2011-05-22 20:44:10.950406
 40366,41963,http://github.com/bai/blueprint-rails,,,,,,2011-05-22 19:16:48.92174,2011-05-22 19:16:48.92652
@@ -33591,7 +33591,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 49125,51919,http://github.com/drKreso/amount_inflector,,,,,,2012-01-06 14:55:25.961217,2012-01-06 14:55:25.965464
 49126,51920,"",,,,,,2012-01-06 15:26:01.086214,2012-01-06 15:26:01.092536
 49127,51921,"","","","",https://github.com/unorthodoxgeek/acts_as_recaptcha,"",2012-01-06 16:20:50.766623,2012-01-06 16:23:02.932345
-49128,51922,https://github.com/onetimesecret/onetime-ruby,,,,,,2012-01-06 16:28:27.231716,2012-01-06 16:28:27.236088
+49128,51922,https://gitlab.com/onetimesecret/sdks/onetimesecret-ruby,,,,,,2012-01-06 16:28:27.231716,2026-12-14 00:41:30.829095
 49129,51923,http://github.com/stephskardal/bloggybak,,,,,,2012-01-06 16:30:04.829818,2012-01-06 16:30:04.833214
 49130,51925,http://development.compassagile.com,"","","",https://github.com/portablemind/compass_agile_enterprise,"",2012-01-06 17:50:31.094245,2012-05-17 20:25:45.362838
 49131,51926,,,,,,,2012-01-06 17:51:01.988776,2012-01-06 17:51:01.988776
@@ -37379,7 +37379,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 52969,55832,http://globo.com,,,,,,2012-03-22 19:41:10.941655,2012-03-22 19:41:10.946685
 52970,55833,http://sixarm.com/,,,,,,2012-03-22 19:43:48.149691,2012-03-22 19:43:48.155524
 52971,55834,https://github.com/crystalcommerce/hijacker,,,,,,2012-03-22 20:25:31.072223,2012-03-22 20:25:31.077033
-52972,55835,https://github.com/pivotal/LicenseFinder,,,,,,2012-03-22 20:35:07.705235,2019-06-10 15:34:31.018709
+52972,55835,https://github.com/sparklemotion/license_finder,,,,,,2012-03-22 20:35:07.705235,2026-12-11 16:25:51.281615
 52973,55836,http://scm.ywesee.com/?p=patinfo2csv/.git;a=summary,,,,,,2012-03-22 20:35:18.636672,2012-03-22 20:35:18.642397
 52974,55837,http://github.com/nerab/pwl,,,,,,2012-03-22 21:10:49.273814,2012-03-22 21:10:49.278741
 52975,55838,http://github.com/baopham/karakuri,,,,,,2012-03-22 21:15:36.234357,2012-03-22 21:15:36.240351
@@ -37778,7 +37778,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 53373,56236,http://jordandcarter.github.com/groute,https://github.com/jordandcarter/groute/wiki,http://jordandcarter.github.com/groute/,"",http://github.com/jordandcarter/groute,https://github.com/jordandcarter/groute/issues,2012-03-29 23:45:06.265358,2012-04-09 06:19:40.021138
 53374,56237,"","","","",https://github.com/iulery/Gamify,"",2012-03-30 00:19:47.223237,2012-03-30 00:24:09.698373
 53375,56238,http://rubygems.org/gems/fairytale,,,,,,2012-03-30 00:33:50.136503,2012-03-30 00:33:50.141401
-53376,56239,https://github.com/twitter/twitter-cldr-rb,,,,,,2012-03-30 00:57:05.498052,2022-11-03 03:56:38.914965
+53376,56239,https://github.com/ruby-i18n/twitter-cldr-rb,,,,,,2012-03-30 00:57:05.498052,2026-12-11 17:16:46.201733
 53377,56240,https://github.com/d11wtq/oedipus,,,,,,2012-03-30 02:38:17.373396,2012-03-30 02:38:17.378056
 53378,56241,http://github.com/fortiusone/geoiq_gem,,,,,,2012-03-30 02:57:05.78543,2012-03-30 02:57:05.795004
 53379,56242,http://www.digitalopera.com/,"","","",https://github.com/digitalopera/is_business_day,https://github.com/digitalopera/is_business_day/issues,2012-03-30 03:19:23.972222,2013-11-13 04:30:09.487298
@@ -64813,7 +64813,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 80763,83751,https://github.com/hboon/purple-monkey,,,,,,2013-08-31 09:26:19.9464,2013-08-31 09:26:19.948857
 80764,83752,https://github.com/newspaperclub/sidekiq_statsd_middleware,,,,,,2013-08-31 11:04:35.893941,2013-08-31 11:04:35.896509
 80765,83753,https://github.com/moaikids/fluent-plugin-reassemble,,,,,,2013-08-31 11:09:33.316871,2013-08-31 11:09:33.318978
-80766,83754,http://github.com/acook/telepath#readme,https://github.com/acook/telepath/wiki,https://github.com/acook/telepath#readme,"",https://github.com/acook/telepath,https://github.com/acook/telepath/issues,2013-08-31 11:48:16.375381,2013-08-31 23:58:47.255647
+80766,83754,http://codeberg.org/acook/telepath#readme,https://github.com/acook/telepath/wiki,https://github.com/acook/telepath#readme,"",https://github.com/acook/telepath,https://github.com/acook/telepath/issues,2013-08-31 11:48:16.375381,2026-12-13 21:15:44.40675
 80767,83755,http://rubygems.org/gems/ses_machine,,,,,,2013-08-31 11:55:52.355332,2013-08-31 11:55:52.357945
 80768,83756,http://rgraphum.com,,,,,,2013-08-31 13:17:33.857081,2013-08-31 13:17:33.859406
 80769,83757,http://github.com/shelling/ladda-sprockets,,,,,,2013-08-31 14:43:26.438575,2013-08-31 14:43:26.440639
